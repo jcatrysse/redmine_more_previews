@@ -33,6 +33,19 @@ module RedmineMorePreviews
       load initializer if has_initializer?
     end
     
+    # A reload in development leaves the classes of the converter in place, built on
+    # classes that are gone: remove them, the initializer loads them again
+    def forget_previous_load
+      lib = File.join(@dir, 'lib', '')
+      Dir.glob("#{lib}*").map{|path| File.basename(path, '.rb').camelize.to_sym}.uniq.each do |name|
+        next unless Object.const_defined?(name, false)
+        next unless Object.const_source_location(name, false).first.to_s.start_with?(lib)
+
+        Object.send(:remove_const, name)
+      end
+      $".reject!{|path| path.start_with?(lib)}
+    end
+
     def to_s
       @dir
     end
@@ -103,7 +116,9 @@ module RedmineMorePreviews
     end
     
     def self.load
+      first_load = directories.nil?
       setup
+      directories.each(&:forget_previous_load) if first_load
       add_autoload_paths
       Rails.logger.info "RedmineMorePreviews: scanning plugins"
       PluginLoader.directories.each do |dir|
