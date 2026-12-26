@@ -659,6 +659,19 @@ class AttachmentPreviewsTest < Redmine::IntegrationTest
     end
   end
 
+  # An attachment follows the issue page there, and so does its preview.
+  if Redmine::Plugin.installed?(:redmine_view_issue_description)
+    def test_no_preview_without_the_permission_to_open_the_issue
+      attachment = preview_attachment(@issue, 'sample.txt')
+      Role.all.each { |role| role.remove_permission!(:view_issue_description) }
+      with_converters(CONVERTERS) do
+        log_user('jsmith', 'jsmith')
+        get "/attachments/more_preview/#{attachment.id}/index.txt"
+        assert_response :forbidden
+      end
+    end
+  end
+
   def test_admin_info_lists_the_converter_checks
     with_converters(CONVERTERS) do
       log_user('admin', 'admin')

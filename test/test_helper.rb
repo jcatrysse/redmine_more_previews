@@ -15,6 +15,14 @@ ActiveSupport::TestCase.setup do
   RedmineMorePreviews::Patches::ApplicationHelperPatch::INLINE_PREVIEW_CACHE.clear
 end
 
+# With redmine_view_issue_description installed a role needs this permission to open an issue
+# and its attachments; without it every preview of these tests is a 403.
+if Redmine::Plugin.installed?(:redmine_view_issue_description)
+  ActiveSupport::TestCase.setup do
+    Role.all.each { |role| role.add_permission!(:view_issue_description) }
+  end
+end
+
 module RedmineMorePreviews
   module TestHelper
     FILES = File.expand_path('fixtures/files', __dir__)
