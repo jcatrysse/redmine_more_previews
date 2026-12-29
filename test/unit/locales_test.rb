@@ -48,6 +48,14 @@ class LocalesTest < ActiveSupport::TestCase
     assert_match(/\AWelkom bij de configuratie van de plugin Redmine More Previews\./, greeting)
   end
 
+  def test_french_and_spanish_say_what_the_english_texts_say
+    assert_equal 'Recharger sans protection', I18n.t(:button_unsafe_update, locale: :fr)
+    french, spanish = %w[fr es].map { |locale| YAML.load_file(File.join(ROOT, "converters/vince/config/locales/#{locale}.yml"))[locale]['vcard'] }
+    assert_equal ['Nom de famille', 'Nom complet', 'Autre'],
+                 [french['N_FIELD']['familyname'], french['FN'], french['GENDER_VALUE']['O']]
+    assert_equal 'Otro', spanish['GENDER_VALUE']['O']
+  end
+
   def texts(tree, prefix = nil)
     tree.each_with_object({}) do |(key, value), all|
       value.is_a?(Hash) ? all.merge!(texts(value, "#{prefix}#{key}.")) : all["#{prefix}#{key}"] = value

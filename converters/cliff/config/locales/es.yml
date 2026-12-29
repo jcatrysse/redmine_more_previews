@@ -28,7 +28,7 @@ es:
   
   redmine_more_previews:
     cliff:
-      text_explanation:                          "archivos de correo electrónico de Internet anteriores"
+      text_explanation:                          Vista previa de archivos de correo electrónico
       label_max_size:                            "Correo más grande (MiB)"
       label_max_parts:                           "Máximo de partes MIME"
       label_max_attachments:                     "Máximo de adjuntos mostrados"

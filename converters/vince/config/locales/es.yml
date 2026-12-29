@@ -54,7 +54,7 @@ es:
     GENDER_VALUE:         
       M:                  "Hombre"
       F:                  "Femenino"
-      O:                  "Buzos"
+      O:                  Otro
       U:                  "?"
       N:                  "-"
     GENDER_FIELD:         
@@ -123,4 +123,3 @@ es:
     vince:                
       text_explanation:   "Vista previa de archivos vcf (tarjetas de visita electrónicas)"
       label_iconize:      "Iconizar"
-      

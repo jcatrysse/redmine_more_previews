@@ -26,13 +26,13 @@ fr:
                           
     N:                    "Nom"
     N_FIELD:              
-      familyname:         "LastName"
+      familyname:         Nom de famille
       givenname:          "Prénom"
       addtionalname:      "Autre(s) nom(s)"
       prefix:             "Titre"
       suffix:             "Complément"
                           
-    FN:                   "Nom. Nom"
+    FN:                   Nom complet
     TEL:                  "Téléphone"
                           
     ADR:                  "Adresse"
@@ -54,7 +54,7 @@ fr:
     GENDER_VALUE:         
       M:                  "Homme"
       F:                  "Femme"
-      O:                  "Plongeurs"
+      O:                  Autre
       U:                  " ?"
       N:                  "-"
     GENDER_FIELD:         
@@ -123,4 +123,3 @@ fr:
     vince:                
       text_explanation:   "Prévisualiser les fichiers vcf (cartes de visite électroniques)"
       label_iconize:      "Iconiser"
-      
