@@ -48,6 +48,10 @@ class LocalesTest < ActiveSupport::TestCase
     assert_match(/\AWelkom bij de configuratie van de plugin Redmine More Previews\./, greeting)
   end
 
+  def test_the_permission_has_a_text
+    assert_equal 'Use Redmine More Previews', I18n.t(:permission_use_redmine_more_previews, locale: :en)
+  end
+
   def test_french_and_spanish_say_what_the_english_texts_say
     assert_equal 'Recharger sans protection', I18n.t(:button_unsafe_update, locale: :fr)
     french, spanish = %w[fr es].map { |locale| YAML.load_file(File.join(ROOT, "converters/vince/config/locales/#{locale}.yml"))[locale]['vcard'] }

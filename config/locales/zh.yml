@@ -22,6 +22,7 @@
 
 zh:
   project_module_redmine_more_previews:                    "Redmine More Previews"
+  permission_use_redmine_more_previews: 使用 Redmine More Previews
   label_redmine_more_previews:                             "Redmine More Previews"
   
   label_redmine_more_previews_global_settings:             "全局设置"

@@ -22,6 +22,7 @@
 
 pt-BR:
   project_module_redmine_more_previews:                    "Redmine More Previews"
+  permission_use_redmine_more_previews: Usar Redmine More Previews
   label_redmine_more_previews:                             "Redmine More Previews"
   
   label_redmine_more_previews_global_settings:             "Configurações globais"
