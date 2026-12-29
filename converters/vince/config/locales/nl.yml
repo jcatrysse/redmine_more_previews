@@ -1,0 +1,91 @@
+# Dutch strings go here for Rails i18n
+nl:
+  vcard:
+    VERSION: Versie
+    PRODID: Product-ID
+    N: Naam
+    N_FIELD:
+      familyname: Achternaam
+      givenname: Voornaam
+      addtionalname: Overige namen
+      prefix: Titel
+      suffix: Toevoeging
+    FN: Volledige naam
+    TEL: Telefoon
+    ADR: Adres
+    ADR_FIELD:
+      pobox: Postbus
+      ext: Afdeling
+      street: Straat
+      locality: Plaats
+      region: Provincie
+      code: Postcode
+      country: Land
+    LABEL: Adreslabel
+    ORG: Organisatie
+    EMAIL: E-mail
+    IMPP: Chat
+    GENDER: Geslacht
+    GENDER_VALUE:
+      M: Man
+      F: Vrouw
+      O: Anders
+      U: "?"
+      N: "-"
+    GENDER_FIELD:
+      gender: Type
+      identity: Identiteit
+    KIND: Soort
+    KIND_VALUE:
+      GROUP: Groep
+      ORG: Organisatie
+      ORGANISATION: Organisatie
+      ORGANIZATION: Organisatie
+      INDIVIDUAL: Persoon
+      LOCATION: Locatie
+      IANA-TOKEN: IANA-token
+      X-NAME: Overig
+    LANG: Taal
+    LANG_VALUE:
+      de: Duits
+      en: Engels
+      es: Spaans
+      fr: Frans
+      pt: Portugees
+      ru: Russisch
+      ja: Japans
+      zh: Chinees
+    TYPE_PARAM_TEL:
+      TEXT: Tekstbericht
+      VOICE: Spraak
+      FAX: Fax
+      CELL: Mobiel
+      VIDEO: Video
+      PAGER: Pager
+      TEXTPHONE: Teksttelefoon
+    URL: Webadres
+    GEO: Geografische coördinaten
+    NOTE: Notitie
+    NICKNAME: Bijnaam
+    BDAY: Geboortedatum
+    ANNIVERSARY: Jubileum
+    ROLE: Rol
+    TITLE: Functie
+    PHOTO: Foto
+    LOGO: Logo
+    SOURCE: Bron
+    CATEGORIES: Categorieën
+    XML: XML
+    REV: Revisie
+    X: Extra
+    TYPE_PARAM:
+      WORK: Werk
+      HOME: Thuis
+      OTHER: Overig
+      PREF: Voorkeur
+    PREF_PARAM: Voorkeur
+    personal: Persoonlijk
+  redmine_more_previews:
+    vince:
+      text_explanation: Voorbeeld van vcf-bestanden (elektronische visitekaartjes)
+      label_iconize: Pictogrammen gebruiken

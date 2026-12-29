@@ -33,6 +33,29 @@ class LocalesTest < ActiveSupport::TestCase
     hash.flat_map { |key, value| value.is_a?(Hash) ? deep_keys(value, "#{prefix}#{key}.") : ["#{prefix}#{key}"] }.sort
   end
 
+  def test_dutch_has_every_english_text_with_its_interpolations
+    Dir[File.join(ROOT, '{.,converters/*}/config/locales/en.yml')].each do |file|
+      english = texts(YAML.load_file(file)['en'])
+      dutch = texts(YAML.load_file(file.sub(/en\.yml\z/, 'nl.yml'))['nl'])
+      assert_equal english.transform_values { |text| names(text) }, dutch.transform_values { |text| names(text) }, file
+    end
+  end
+
+  def test_the_greeting_of_the_settings_is_dutch
+    greeting = I18n.with_locale(:nl) do
+      ApplicationController.render(partial: '/settings/redmine_more_previews/welcome/greeting')
+    end
+    assert_match(/\AWelkom bij de configuratie van de plugin Redmine More Previews\./, greeting)
+  end
+
+  def texts(tree, prefix = nil)
+    tree.each_with_object({}) do |(key, value), all|
+      value.is_a?(Hash) ? all.merge!(texts(value, "#{prefix}#{key}.")) : all["#{prefix}#{key}"] = value
+    end
+  end
+
+  def names(text) = text.scan(/%\{\w+\}/).sort
+
   def test_brazilian_portuguese_is_found_under_redmine_locale_name
     # Redmine's locale is "pt-BR"; config/locales/pt-BR.yml carries that key (GEOxyz b564c08)
     assert_equal 'pt-BR', YAML.load_file(File.join(ROOT, 'config/locales/pt-BR.yml')).keys.first

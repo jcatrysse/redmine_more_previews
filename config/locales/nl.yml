@@ -1,0 +1,34 @@
+# Dutch strings go here for Rails i18n
+nl:
+  project_module_redmine_more_previews: Redmine More Previews
+  label_redmine_more_previews: Redmine More Previews
+  label_redmine_more_previews_global_settings: Algemene instellingen
+  text_more_previews_embed_setting: Voorbeeld insluiten op de voorbeeldpagina
+  text_more_previews_use_object_embed: met <object><embed>-tag
+  text_more_previews_use_iframe: met <iframe>-tag
+  text_help_redmine_more_previews_embed_settings: De optie met de <object>-tag, met terugval op een <embed>-tag, is geen geldige HTML, maar werkt in de meeste browsers, ook oudere. De optie met de <iframe>-tag is geldige HTML.
+  label_use_cache: Cache
+  text_more_previews_cache: Gemaakte voorbeelden in de cache bewaren
+  text_help_redmine_more_previews_cache: Met de cache worden voorbeelden bij herhaald bekijken veel sneller getoond, maar de map /tmp in de hoofdmap van Redmine kan er groot door worden.
+  text_more_previews_limits: Limieten voor de conversie
+  label_conversion_timeout: Tijdslimiet (seconden)
+  label_lock_timeout: Wachtlimiet (seconden)
+  label_max_conversions: Gelijktijdige conversies
+  label_max_repository_file: Grootste bestand uit een repository (MiB)
+  label_max_output: Grootste getoonde voorbeeld (MiB)
+  label_max_cache: Grootte van de cache (MiB)
+  label_failure_ttl: Mislukte conversies onthouden (minuten)
+  text_help_redmine_more_previews_limits: Een conversie die langer duurt dan de tijdslimiet, wordt gestopt met alle programma's die ze gestart heeft (Libre krijgt minstens 120 seconden). Een aanvraag krijgt antwoord 503 (probeer het later opnieuw) als alle conversies, geteld over alle Redmine-processen, bezet zijn, of als ze langer dan de wachtlimiet wacht op een voorbeeld dat nog geconverteerd wordt. Een bestand uit een repository of een voorbeeld dat groter is dan de limiet, krijgt antwoord 413. Zodra de cache groter is dan de ingestelde grootte, worden nieuwe voorbeelden bij elke aanvraag geconverteerd en niet bewaard. Een mislukte conversie wordt niet opnieuw geprobeerd zolang ze onthouden wordt, tot een beheerder het voorbeeld opnieuw laadt. Alleen beheerders kunnen voorbeelden opnieuw laden en het onbeveiligde voorbeeld van e-mails bekijken.
+  text_more_previews_busy: Het voorbeeld wordt gemaakt of de server is bezet. Probeer het later opnieuw.
+  text_more_previews_too_large: Het bestand is te groot voor een voorbeeld.
+  text_more_previews_image_failed: Het voorbeeld kon niet worden getoond. De afbeelding is mogelijk te groot (de limieten zijn 16.000 pixels breed of hoog en 128 megapixels in totaal, en de grootte in de instellingen van Maggie voor HEIC- en TIFF-afbeeldingen), of de conversie is mislukt. Download het bestand om het te bekijken.
+  text_more_previews_inline_too_large: Het ingesloten voorbeeld is te groot. Download het bestand om het te bekijken.
+  text_more_previews_inline_too_complex: Het ingesloten voorbeeld is te complex om te tonen. Download het bestand om het te bekijken.
+  error_more_previews_invalid_libre_format: Ongeldig conversieformaat voor LibreOffice. De instellingen zijn niet opgeslagen.
+  error_more_previews_unreadable_image_format: "ImageMagick kan %{formats} niet lezen (controleer met: convert -list format, of magick -list format voor ImageMagick 7). De instellingen zijn niet opgeslagen."
+  label_redmine_more_previews_plugins_settings: Instellingen van de plugins
+  button_unsafe_update: Onbeveiligd herladen
+  label_debug: Debug
+  text_help_redmine_more_previews_debug: Debuginformatie tonen in plaats van een geconverteerd bestand
+  label_use_absolute_path: URL met host
+  text_help_redmine_more_previews_absolute: (URL met schema en host gebruiken) voor de <iframe>- of <embed>-tag.

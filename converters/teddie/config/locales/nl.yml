@@ -1,0 +1,5 @@
+# Dutch strings go here for Rails i18n
+nl:
+  redmine_more_previews:
+    teddie:
+      text_explanation: Tekstbestanden bekijken en bewerken

@@ -1,0 +1,8 @@
+# Dutch strings go here for Rails i18n
+nl:
+  label_resample: Resamplen met
+  redmine_more_previews:
+    maggie:
+      text_explanation: Afbeeldingen converteren en/of verkleinen
+      label_max_megapixels: Grootste HEIC- of TIFF-afbeelding (megapixels)
+      text_help_limits: "Een HEIC- of TIFF-afbeelding wordt alleen geconverteerd als de header de grootte vermeldt en die binnen de limiet valt: een grotere krijgt antwoord 413 (te groot). De bibliotheken die deze afbeeldingen decoderen, gebruiken eigen geheugen voor de hele afbeelding, buiten de limieten van ImageMagick om."

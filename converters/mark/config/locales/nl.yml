@@ -1,0 +1,6 @@
+# Dutch strings go here for Rails i18n
+nl:
+  text_pandoc_available: Pandoc beschikbaar
+  redmine_more_previews:
+    mark:
+      text_explanation: Voorbeeld van markdownbestanden met Pandoc

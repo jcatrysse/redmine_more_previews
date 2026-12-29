@@ -1,0 +1,21 @@
+# Dutch strings go here for Rails i18n
+nl:
+  label_mail_field_date: Datum
+  label_mail_field_from: Van
+  label_mail_field_to: Aan
+  label_mail_field_cc: Cc
+  label_mail_field_subject: Onderwerp
+  redmine_more_previews:
+    cliff:
+      text_explanation: Voorbeeld van e-mailbestanden
+      label_max_size: Grootste e-mail (MiB)
+      label_max_parts: Maximum aantal MIME-delen
+      label_max_attachments: Maximum aantal getoonde bijlagen
+      text_help_limits: Van een grotere e-mail of een e-mail met meer MIME-delen wordt geen voorbeeld getoond. Bijlagen boven de limiet worden in de lijst geteld, maar niet uitgepakt.
+      text_more_attachments: en nog %{count} bijlagen
+      text_not_previewed: Van de e-mail kon geen voorbeeld worden getoond.
+      text_refused_size: de e-mail is groter dan %{size} MiB
+      text_refused_envelope: de e-mail begint met een "From"-regel van meer dan %{count} tekens
+      text_refused_parts: de e-mail heeft meer dan %{count} delen
+      text_refused_depth: de e-mail heeft meer dan %{count} geneste multipart-delen
+      text_refused_nested: de geneste multipart-delen van de e-mail zijn samen groter dan %{size} MiB

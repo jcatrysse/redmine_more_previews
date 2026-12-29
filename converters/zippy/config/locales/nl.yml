@@ -1,0 +1,16 @@
+# Dutch strings go here for Rails i18n
+nl:
+  label_zippy: Zippy
+  label_filepath: Pad
+  label_filename: Bestandsnaam
+  label_filesize: Grootte
+  label_compressed_filesize: Gecomprimeerde grootte
+  redmine_more_previews:
+    zippy:
+      text_explanation: Voorbeeld van zip-bestanden
+      text_list_truncated: "De lijst stopt hier: het archief bevat meer of grotere items dan er getoond worden."
+      label_max_entries: Maximum aantal items
+      label_max_inflated: Maximum uitgepakt uit een tar of tgz (MiB)
+      label_max_asset: Grootste uitgepakte bestand (MiB)
+      label_max_stored: Maximum bewaard per archief (MiB)
+      text_help_limits: Een archief met meer items of een bestand boven de limiet krijgt antwoord 413 (te groot). De lijst van een tar of tgz stopt bij de limieten.

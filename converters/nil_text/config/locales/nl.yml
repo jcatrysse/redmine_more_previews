@@ -1,0 +1,8 @@
+# Dutch strings go here for Rails i18n
+nl:
+  label_example: Voorbeeld
+  text_nil_program_available: Voorbeeldprogramma beschikbaar
+  text_warning_do_not_use_in_production: NilText dient alleen voor ontwikkeling en diagnose. Schakel het niet in op een productieomgeving.
+  redmine_more_previews:
+    nil_text:
+      text_explanation: Voorbeeldplugin om te zien hoe u eigen plugins schrijft.

@@ -1,0 +1,6 @@
+# Dutch strings go here for Rails i18n
+nl:
+  text_libre_office_available: LibreOffice beschikbaar in zijn sandbox (bubblewrap)
+  redmine_more_previews:
+    libre:
+      text_explanation: Voorbeeld van kantoorbestanden met LibreOffice
